@@ -47,3 +47,9 @@ lib
 
 LICENSE.APACHE
 LICENSE.MIT
+
+# Claude Code
+.mcp.json
+.tracker/
+.claude/settings.local.json
+.claude/agent-memory-local/
